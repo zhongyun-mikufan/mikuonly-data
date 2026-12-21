@@ -7,6 +7,7 @@
   "scripts": {
     "build": "node scripts/build-catalog.mjs",
     "validate": "node scripts/validate.mjs",
-    "check": "npm run build && npm run validate && git diff --exit-code -- dist/catalog.json"
+    "test": "node --test scripts/catalog-validation.test.mjs",
+    "check": "npm run build && npm run validate && npm test && git diff --exit-code -- dist/catalog.json"
   }
 }

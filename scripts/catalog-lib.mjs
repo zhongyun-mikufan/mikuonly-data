@@ -194,6 +194,7 @@ export function validateCatalog(catalog, sourceFiles) {
   const sequences = new Map();
   for (const event of catalog.events) {
     if (!event.name?.trim()) errors.push(`event ${event.id}: missing name`);
+    if (event.startTime != null && (typeof event.startTime !== "string" || !/^(?:[01]\d|2[0-3]):[0-5]\d$/.test(event.startTime))) errors.push(`event ${event.id}: invalid startTime (expected HH:MM or null)`);
     validateI18n("event", event, ["name"]);
     if (event.seriesId && !seriesIds.has(event.seriesId)) errors.push(`event ${event.id}: unknown series ${event.seriesId}`);
     if (event.venueId && !venueIds.has(event.venueId)) errors.push(`event ${event.id}: unknown venue ${event.venueId}`);
