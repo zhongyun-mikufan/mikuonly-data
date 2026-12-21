@@ -1,0 +1,109 @@
+{
+  "eventId": "EVT-GALAXY-2020-D2",
+  "tracks": [
+    {
+      "id": "EVT-GALAXY-2020-D2-S001",
+      "eventId": "EVT-GALAXY-2020-D2",
+      "songId": "SONG-0486",
+      "sequence": 1,
+      "sequenceStatus": "確認済み",
+      "performedTitle": "水色侵略",
+      "vocalsText": "初音ミク",
+      "producer": "ナユタン星人",
+      "performanceType": "miku_solo",
+      "sourceUrl": "https://vocadb.net/L/9083",
+      "notes": null
+    },
+    {
+      "id": "EVT-GALAXY-2020-D2-S002",
+      "eventId": "EVT-GALAXY-2020-D2",
+      "songId": "SONG-0332",
+      "sequence": 2,
+      "sequenceStatus": "確認済み",
+      "performedTitle": "ワールドイズマイン",
+      "vocalsText": "初音ミク",
+      "producer": "ryo(supercell)",
+      "performanceType": "miku_solo",
+      "sourceUrl": "https://vocadb.net/L/9083",
+      "notes": null
+    },
+    {
+      "id": "EVT-GALAXY-2020-D2-S003",
+      "eventId": "EVT-GALAXY-2020-D2",
+      "songId": "SONG-0487",
+      "sequence": 3,
+      "sequenceStatus": "確認済み",
+      "performedTitle": "バイオレンストリガー",
+      "vocalsText": "初音ミク",
+      "producer": "八王子P",
+      "performanceType": "miku_solo",
+      "sourceUrl": "https://vocadb.net/L/9083",
+      "notes": null
+    },
+    {
+      "id": "EVT-GALAXY-2020-D2-S004",
+      "eventId": "EVT-GALAXY-2020-D2",
+      "songId": "SONG-0488",
+      "sequence": 4,
+      "sequenceStatus": "確認済み",
+      "performedTitle": "マカロン",
+      "vocalsText": "初音ミク",
+      "producer": "ATOLS",
+      "performanceType": "miku_solo",
+      "sourceUrl": "https://vocadb.net/L/9083",
+      "notes": null
+    },
+    {
+      "id": "EVT-GALAXY-2020-D2-S005",
+      "eventId": "EVT-GALAXY-2020-D2",
+      "songId": "SONG-0266",
+      "sequence": 5,
+      "sequenceStatus": "確認済み",
+      "performedTitle": "ビターチョコデコレーション",
+      "vocalsText": "初音ミク",
+      "producer": "Syudou",
+      "performanceType": "miku_solo",
+      "sourceUrl": "https://vocadb.net/L/9083",
+      "notes": null
+    },
+    {
+      "id": "EVT-GALAXY-2020-D2-S006",
+      "eventId": "EVT-GALAXY-2020-D2",
+      "songId": "SONG-0267",
+      "sequence": 6,
+      "sequenceStatus": "確認済み",
+      "performedTitle": "ヒバナ",
+      "vocalsText": "初音ミク",
+      "producer": "DECO*27",
+      "performanceType": "miku_solo",
+      "sourceUrl": "https://vocadb.net/L/9083",
+      "notes": null
+    },
+    {
+      "id": "EVT-GALAXY-2020-D2-S007",
+      "eventId": "EVT-GALAXY-2020-D2",
+      "songId": "SONG-0489",
+      "sequence": 7,
+      "sequenceStatus": "確認済み",
+      "performedTitle": "世界の真ん中を歩く",
+      "vocalsText": "初音ミク",
+      "producer": "夏代孝明",
+      "performanceType": "miku_solo",
+      "sourceUrl": "https://vocadb.net/L/9083",
+      "notes": null
+    },
+    {
+      "id": "EVT-GALAXY-2020-D2-S008",
+      "eventId": "EVT-GALAXY-2020-D2",
+      "songId": "SONG-0133",
+      "sequence": 8,
+      "sequenceStatus": "確認済み",
+      "performedTitle": "Tell Your World",
+      "vocalsText": "初音ミク",
+      "producer": "livetune",
+      "performanceType": "miku_solo",
+      "sourceUrl": "https://vocadb.net/L/9083",
+      "notes": null
+    }
+  ]
+}
