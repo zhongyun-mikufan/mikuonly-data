@@ -23,6 +23,8 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: "22"
+      - name: Reject tracked build outputs
+        run: test -z "$(git ls-files -- dist/)"
       - name: Build and validate
         run: npm run check
 
