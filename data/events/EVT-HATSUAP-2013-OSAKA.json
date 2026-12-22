@@ -1,0 +1,38 @@
+{
+  "id": "EVT-HATSUAP-2013-OSAKA",
+  "seriesId": "SER-004",
+  "seriesName": "その他公式ライブ／出演",
+  "name": "夏祭初音鑑 大阪公演",
+  "startDate": "2013-08-03",
+  "endDate": "2013-08-07",
+  "year": 2013,
+  "performanceType": "単独公演",
+  "startTime": null,
+  "city": "大阪",
+  "countryRegion": "日本",
+  "venueName": "グランフロント大阪 北館4F ナレッジシアター",
+  "venueId": null,
+  "capacitySnapshot": null,
+  "setlistVariant": "ライブ単位集計",
+  "status": "開催済",
+  "granularity": "ライブ単位",
+  "roleType": "メイン",
+  "organizer": null,
+  "videoRelease": null,
+  "verificationStatus": "公開資料で曲順を確認",
+  "sourceUrl": "https://blog.piapro.net/2013/06/livehatsune-appeanrace.html",
+  "notes": "会場単位の曲目・曲順。公演ごとの差異は未確認。大阪公演の観覧記録に基づく。",
+  "recordUnit": "aggregate",
+  "setlistScope": "aggregate",
+  "i18n": {
+    "ja": {
+      "name": "夏祭初音鑑 大阪公演"
+    },
+    "zh": {
+      "name": "夏祭初音鉴 大阪"
+    },
+    "en": {
+      "name": "HATSUNE Appearance 2013 Osaka"
+    }
+  }
+}

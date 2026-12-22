@@ -1,0 +1,38 @@
+{
+  "id": "EVT-HATSUAP-2013-TOKYO",
+  "seriesId": "SER-004",
+  "seriesName": "その他公式ライブ／出演",
+  "name": "夏祭初音鑑 東京公演",
+  "startDate": "2013-08-21",
+  "endDate": "2013-08-29",
+  "year": 2013,
+  "performanceType": "単独公演",
+  "startTime": null,
+  "city": "東京",
+  "countryRegion": "日本",
+  "venueName": "ベルサール秋葉原 B1F",
+  "venueId": null,
+  "capacitySnapshot": null,
+  "setlistVariant": "ライブ単位集計",
+  "status": "開催済",
+  "granularity": "ライブ単位",
+  "roleType": "メイン",
+  "organizer": null,
+  "videoRelease": null,
+  "verificationStatus": "公開資料で曲順を確認",
+  "sourceUrl": "https://prtimes.jp/main/html/rd/p/000000106.000007006.html",
+  "notes": "会場単位の曲目・曲順。公演ごとの差異は未確認。曲順は秋葉原公演の映像作品の収録順に基づく。",
+  "recordUnit": "aggregate",
+  "setlistScope": "aggregate",
+  "i18n": {
+    "ja": {
+      "name": "夏祭初音鑑 東京公演"
+    },
+    "zh": {
+      "name": "夏祭初音鉴 东京"
+    },
+    "en": {
+      "name": "HATSUNE Appearance 2013 Tokyo"
+    }
+  }
+}
