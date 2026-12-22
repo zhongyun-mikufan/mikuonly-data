@@ -13,14 +13,14 @@ MikuOnly Data 希望尽可能保留**可验证、可追溯、不过度推测**�
 2. 修改歌单、曲序、演唱者、举办日期、会场等事实数据时，请附上来源。
 3. 不要因为“同一巡演其他场次是这样”就推测当前场次。无法确认的数据请保持未知。
 4. 已存在的 `event id`、`song id`、`series id`、`setlist item id` 属于稳定 ID。即使纠错导致排序变化，也不要无必要修改这些 ID。
-5. 数据修正请修改 `data/` 下的源数据，再用 `npm run build` 更新 `dist/catalog.json`，不要手工编辑生成文件。文档或工具任务可修改对应文件。
+5. 数据修正只提交 `data/` 下的源文件。CI 自动生成 catalog，请勿提交 `dist/`。
 
 ### Pull Request 流程
 
 1. Fork 本仓库
 2. 创建工作分支
 3. 修改 `data/` 中对应数据
-4. 运行 `npm run check`
+4. 可选，本地运行 `npm run check`
 5. 在 PR 模板中写明修改内容和 Source / 出典
 6. CI 通过后等待 review
 
@@ -67,14 +67,14 @@ MikuOnly Data では、**確認可能・追跡可能で、推測に頼らない�
 2. セットリスト、曲順、歌唱者、開催日、会場などの事実データを変更する場合は出典を付けてください。
 3. 「同じツアーの別公演も同じだった」という理由だけで推測して埋めないでください。確認できないものは不明のまま残します。
 4. 既存の `event id`、`song id`、`series id`、`setlist item id` は stable ID です。誤り訂正によって並び順が変わる場合でも、不要に変更しないでください。
-5. データ修正は `data/` 以下を編集し、`npm run build` で `dist/catalog.json` を更新します。生成物は直接編集しません。文書・ツールの変更は対応するファイルを編集できます。
+5. データ修正は `data/` のみをコミットします。CI が生成する `dist/` は含めません。
 
 ### Pull Request の流れ
 
 1. この repository を Fork
 2. 作業 branch を作成
 3. `data/` を修正
-4. `npm run check` を実行
+4. 任意でローカルで `npm run check` を実行
 5. PR template に変更内容と Source / 出典を記入
 6. CI が通った状態で review を待つ
 
@@ -117,14 +117,14 @@ MikuOnly Data prioritizes information that is **verifiable, traceable, and not b
 2. Provide a source when changing factual data such as setlists, song order, performers, dates, or venues.
 3. Do not fill unknown values simply because another performance in the same tour used the same data. Leave unverifiable information unknown.
 4. Existing `event id`, `song id`, `series id`, and `setlist item id` values are stable IDs. Do not change them unnecessarily, even when a correction changes ordering.
-5. For data corrections, edit source files under `data/`, then update `dist/catalog.json` with `npm run build`; never hand-edit generated files. Documentation or tool tasks may edit the corresponding files.
+5. For data corrections, commit only source files in `data/`. CI generates the catalog. Do not commit `dist/`.
 
 ### Pull Request workflow
 
 1. Fork this repository
 2. Create a working branch
 3. Edit the relevant files under `data/`
-4. Run `npm run check`
+4. Optionally run locally `npm run check`
 5. Describe the change and its Source in the PR template
 6. Wait for review after CI passes
 

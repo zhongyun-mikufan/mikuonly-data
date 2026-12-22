@@ -28,7 +28,7 @@
 对于歌单、曲序、演唱者、日期、会场、歌曲信息等事实性修改，请务必提供用于确认的来源。  
 **请勿根据同一巡演或其他场次的内容推测未知数据。** 无法确认的内容应保持未知，而不是补猜。
 
-本地检查：
+CI 校验 main 后发布 `catalog-<完整 SHA>`，包含 catalog、SHA256 和 manifest。请勿提交 dist。可选本地检查：
 
 ```bash
 npm run check
@@ -72,7 +72,7 @@ Git を使わない場合は、Issues の **Setlist / data correction** template
 セットリスト、曲順、歌唱者、日付、会場、楽曲情報などの事実データを変更する場合は、確認に使用した出典を必ず記載してください。  
 **同じツアーや別公演の内容から、未確認データを推測して埋めないでください。** 確認できないものは不明のまま扱います。
 
-ローカル検証：
+main の検証後に CI が `catalog-<完全な SHA>` として catalog、SHA256、manifest を公開します。dist はコミット不要です。任意のローカル検証：
 
 ```bash
 npm run check
@@ -116,7 +116,7 @@ If you do not use Git, you can report an error through the **Setlist / data corr
 For factual changes such as setlists, song order, performers, dates, venues, or song information, please include the source used to verify the correction.  
 **Do not infer unknown data from another performance, even within the same tour.** If something cannot be verified, leave it unknown rather than guessing.
 
-Local validation:
+After main passes validation, CI publishes the catalog, SHA256 and manifest under `catalog-<full SHA>`. Do not commit dist. Optional local validation:
 
 ```bash
 npm run check

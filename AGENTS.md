@@ -9,7 +9,7 @@
 ## Data and validation
 
 - Preserve stable IDs and canonical names. Support factual corrections with sources; leave unverifiable facts unknown. Localization details belong in CONTRIBUTING.md.
-- Edit source data, never hand-edit `dist/catalog.json`. Generate it with `npm run build` when data changes, and include the generated diff.
+- Edit source data only for catalog changes. Never commit `dist/`. CI builds and tests the catalog, then publishes assets for each validated main commit under `catalog-<full SHA>`.
 - For data or tool changes, run `npm run check` and any relevant tool checks. For documentation-only changes, check affected links, paths, commands, and consistency. Keep existing CI requirements; do not repeat successful checks without new changes or failures.
 
 ## Autonomy and completion
