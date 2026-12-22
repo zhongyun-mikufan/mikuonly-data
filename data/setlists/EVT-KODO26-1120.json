@@ -12,20 +12,20 @@
       "producer": "malo",
       "performanceType": "other",
       "sourceUrl": "https://w.atwiki.jp/hmiku/pages/81048.html",
-      "notes": "オープニング"
+      "notes": "オープニング。ワンコーラスのみの演奏"
     },
     {
       "id": "EVT-KODO26-1120-02",
       "eventId": "EVT-KODO26-1120",
-      "songId": "SONG-0511",
+      "songId": "SONG-0513",
       "sequence": 2,
       "sequenceStatus": "暫定",
-      "performedTitle": "（鼓童楽曲）",
+      "performedTitle": "兆",
       "vocalsText": "鼓童",
       "producer": "鼓童",
       "performanceType": "other",
-      "sourceUrl": "https://w.atwiki.jp/hmiku/pages/81048.html",
-      "notes": "曲名未定"
+      "sourceUrl": "https://x.com/tellT25/status/2124444845498626383",
+      "notes": null
     },
     {
       "id": "EVT-KODO26-1120-03",
@@ -38,7 +38,7 @@
       "producer": "DECO*27",
       "performanceType": "other",
       "sourceUrl": "https://w.atwiki.jp/hmiku/pages/81048.html",
-      "notes": null
+      "notes": "曲中からの演奏"
     },
     {
       "id": "EVT-KODO26-1120-04",
@@ -103,7 +103,7 @@
       "producer": "Kanaria",
       "performanceType": "other",
       "sourceUrl": "https://w.atwiki.jp/hmiku/pages/81048.html",
-      "notes": null
+      "notes": "4匹の鬼がステージに登場"
     },
     {
       "id": "EVT-KODO26-1120-09",
@@ -121,21 +121,60 @@
     {
       "id": "EVT-KODO26-1120-10",
       "eventId": "EVT-KODO26-1120",
-      "songId": "SONG-0396",
+      "songId": "SONG-0514",
       "sequence": 10,
+      "sequenceStatus": "暫定",
+      "performedTitle": "峰の風",
+      "vocalsText": "鼓童",
+      "producer": "鼓童",
+      "performanceType": "other",
+      "sourceUrl": "https://x.com/tellT25/status/2124444845498626383",
+      "notes": null
+    },
+    {
+      "id": "EVT-KODO26-1120-11",
+      "eventId": "EVT-KODO26-1120",
+      "songId": "SONG-0515",
+      "sequence": 11,
+      "sequenceStatus": "暫定",
+      "performedTitle": "木遣り",
+      "vocalsText": "鼓童",
+      "producer": "鼓童",
+      "performanceType": "other",
+      "sourceUrl": "https://x.com/tellT25/status/2124444845498626383",
+      "notes": "一部歌詞がミクを彷彿させるものに変更"
+    },
+    {
+      "id": "EVT-KODO26-1120-12",
+      "eventId": "EVT-KODO26-1120",
+      "songId": "SONG-0445",
+      "sequence": 12,
+      "sequenceStatus": "暫定",
+      "performedTitle": "三宅",
+      "vocalsText": "鼓童",
+      "producer": "鼓童",
+      "performanceType": "other",
+      "sourceUrl": "https://x.com/tellT25/status/2124444845498626383",
+      "notes": null
+    },
+    {
+      "id": "EVT-KODO26-1120-13",
+      "eventId": "EVT-KODO26-1120",
+      "songId": "SONG-0396",
+      "sequence": 13,
       "sequenceStatus": "暫定",
       "performedTitle": "大江戸ジュリアナイト",
       "vocalsText": "鼓童",
       "producer": "Mitchie M",
       "performanceType": "other",
       "sourceUrl": "https://w.atwiki.jp/hmiku/pages/81048.html",
-      "notes": null
+      "notes": "MC②は外郎売オマージュの口上"
     },
     {
-      "id": "EVT-KODO26-1120-11",
+      "id": "EVT-KODO26-1120-14",
       "eventId": "EVT-KODO26-1120",
       "songId": "SONG-0321",
-      "sequence": 11,
+      "sequence": 14,
       "sequenceStatus": "暫定",
       "performedTitle": "リモコン",
       "vocalsText": "鼓童",
@@ -145,10 +184,10 @@
       "notes": null
     },
     {
-      "id": "EVT-KODO26-1120-12",
+      "id": "EVT-KODO26-1120-15",
       "eventId": "EVT-KODO26-1120",
       "songId": "SONG-0359",
-      "sequence": 12,
+      "sequence": 15,
       "sequenceStatus": "暫定",
       "performedTitle": "混沌ブギ",
       "vocalsText": "鼓童",
@@ -158,10 +197,10 @@
       "notes": null
     },
     {
-      "id": "EVT-KODO26-1120-13",
+      "id": "EVT-KODO26-1120-16",
       "eventId": "EVT-KODO26-1120",
       "songId": "SONG-0270",
-      "sequence": 13,
+      "sequence": 16,
       "sequenceStatus": "暫定",
       "performedTitle": "ヒビカセ",
       "vocalsText": "鼓童",
@@ -171,10 +210,49 @@
       "notes": null
     },
     {
-      "id": "EVT-KODO26-1120-14",
+      "id": "EVT-KODO26-1120-17",
+      "eventId": "EVT-KODO26-1120",
+      "songId": "SONG-0516",
+      "sequence": 17,
+      "sequenceStatus": "暫定",
+      "performedTitle": "山唄",
+      "vocalsText": "鼓童",
+      "producer": "鼓童",
+      "performanceType": "other",
+      "sourceUrl": "https://x.com/tellT25/status/2124444845498626383",
+      "notes": null
+    },
+    {
+      "id": "EVT-KODO26-1120-18",
+      "eventId": "EVT-KODO26-1120",
+      "songId": "SONG-0517",
+      "sequence": 18,
+      "sequenceStatus": "暫定",
+      "performedTitle": "大太鼓",
+      "vocalsText": "鼓童",
+      "producer": "鼓童",
+      "performanceType": "other",
+      "sourceUrl": "https://x.com/tellT25/status/2124444845498626383",
+      "notes": null
+    },
+    {
+      "id": "EVT-KODO26-1120-19",
+      "eventId": "EVT-KODO26-1120",
+      "songId": "SONG-0518",
+      "sequence": 19,
+      "sequenceStatus": "暫定",
+      "performedTitle": "屋台囃子",
+      "vocalsText": "鼓童",
+      "producer": "鼓童",
+      "performanceType": "other",
+      "sourceUrl": "https://x.com/tellT25/status/2124444845498626383",
+      "notes": null
+    },
+    {
+      "id": "EVT-KODO26-1120-20",
       "eventId": "EVT-KODO26-1120",
       "songId": "SONG-0196",
-      "sequence": 14,
+      "sequence": 20,
       "sequenceStatus": "暫定",
       "performedTitle": "グリーンライツ・セレナーデ",
       "vocalsText": "鼓童",
@@ -184,10 +262,10 @@
       "notes": "通常版歌詞"
     },
     {
-      "id": "EVT-KODO26-1120-15",
+      "id": "EVT-KODO26-1120-21",
       "eventId": "EVT-KODO26-1120",
       "songId": "SONG-0306",
-      "sequence": 15,
+      "sequence": 21,
       "sequenceStatus": "暫定",
       "performedTitle": "メルト",
       "vocalsText": "初音ミク",
@@ -197,43 +275,43 @@
       "notes": null
     },
     {
-      "id": "EVT-KODO26-1120-16",
+      "id": "EVT-KODO26-1120-22",
       "eventId": "EVT-KODO26-1120",
       "songId": "SONG-0092",
-      "sequence": 16,
+      "sequence": 22,
       "sequenceStatus": "暫定",
       "performedTitle": "NEPPUU〜熱風〜",
       "vocalsText": "初音ミク",
       "producer": "みきとP",
       "performanceType": "miku_solo",
       "sourceUrl": "https://w.atwiki.jp/hmiku/pages/81048.html",
-      "notes": "初音ミク×鼓童'23 テーマソング"
+      "notes": "アンコール。初音ミク×鼓童'23 テーマソング"
     },
     {
-      "id": "EVT-KODO26-1120-17",
+      "id": "EVT-KODO26-1120-23",
       "eventId": "EVT-KODO26-1120",
       "songId": "SONG-0363",
-      "sequence": 17,
+      "sequence": 23,
       "sequenceStatus": "暫定",
       "performedTitle": "桜ノ雨",
       "vocalsText": "鼓童, 初音ミク",
       "producer": "halyosy",
       "performanceType": "miku_collaboration",
       "sourceUrl": "https://w.atwiki.jp/hmiku/pages/81048.html",
-      "notes": "鼓童メンバーメイン歌唱、初音ミクコーラス"
+      "notes": "鼓童メンバーメイン歌唱、初音ミクコーラス。土曜のみ演奏前に合唱メッセージあり"
     },
     {
-      "id": "EVT-KODO26-1120-18",
+      "id": "EVT-KODO26-1120-24",
       "eventId": "EVT-KODO26-1120",
       "songId": "SONG-0133",
-      "sequence": 18,
+      "sequence": 24,
       "sequenceStatus": "暫定",
       "performedTitle": "Tell Your World",
       "vocalsText": "初音ミク",
       "producer": "livetune",
       "performanceType": "miku_solo",
       "sourceUrl": "https://w.atwiki.jp/hmiku/pages/81048.html",
-      "notes": null
+      "notes": "星の天井演出あり"
     }
   ]
 }

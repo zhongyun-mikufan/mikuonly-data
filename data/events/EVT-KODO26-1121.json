@@ -19,11 +19,11 @@
   "roleType": "メイン",
   "organizer": null,
   "videoRelease": null,
-  "verificationStatus": "日程確認済み",
+  "verificationStatus": "確認済み",
   "sourceUrl": "https://kyouen-kodo-miku.com/",
-  "notes": "初音ミクは一部楽曲の歌唱のみで、ステージ出演なし。初音ミクWikiの曲順は暫定のため未登録。",
+  "notes": "初音ミクは一部楽曲の歌唱のみで、ステージ出演なし。セットリストは初音ミクWiki（暫定曲順）を基に、観客まとめ（X @tellT25）で鼓童パートを補完した24曲を登録。",
   "recordUnit": "performance",
-  "setlistScope": "none",
+  "setlistScope": "shared",
   "i18n": {
     "ja": {
       "name": "鼓童×初音ミク 響演 ～和楽器スペシャルライブ～"
