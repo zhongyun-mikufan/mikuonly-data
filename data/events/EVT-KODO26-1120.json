@@ -1,0 +1,38 @@
+{
+  "id": "EVT-KODO26-1120",
+  "seriesId": "SER-008",
+  "seriesName": "初音ミク×鼓童",
+  "name": "鼓童×初音ミク 響演 ～和楽器スペシャルライブ～",
+  "startDate": "2026-11-20",
+  "endDate": "2026-11-20",
+  "year": 2026,
+  "performanceType": "夜公演",
+  "startTime": "19:00",
+  "city": "東京",
+  "countryRegion": "日本",
+  "venueName": "NHKホール",
+  "venueId": "VEN-0107",
+  "capacitySnapshot": null,
+  "setlistVariant": "夜公演",
+  "status": "開催済",
+  "granularity": "公演単位",
+  "roleType": "メイン",
+  "organizer": null,
+  "videoRelease": null,
+  "verificationStatus": "日程確認済み",
+  "sourceUrl": "https://kyouen-kodo-miku.com/",
+  "notes": "初音ミクは一部楽曲の歌唱のみで、ステージ出演なし。初音ミクWikiの曲順は暫定のため未登録。",
+  "recordUnit": "performance",
+  "setlistScope": "none",
+  "i18n": {
+    "ja": {
+      "name": "鼓童×初音ミク 響演 ～和楽器スペシャルライブ～"
+    },
+    "zh": {
+      "name": "鼓童×初音未来 响演 ～和乐器特别演唱会～"
+    },
+    "en": {
+      "name": "Kodo × Hatsune Miku Kyoen 2026"
+    }
+  }
+}
