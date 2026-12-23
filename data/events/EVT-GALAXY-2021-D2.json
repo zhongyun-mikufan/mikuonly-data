@@ -1,0 +1,38 @@
+{
+  "id": "EVT-GALAXY-2021-D2",
+  "seriesId": "SER-004",
+  "seriesName": "その他公式ライブ／出演",
+  "name": "初音ミク GALAXY LIVE 2021",
+  "startDate": "2021-12-19",
+  "endDate": "2021-12-19",
+  "year": 2021,
+  "performanceType": "オンライン公演",
+  "startTime": "18:00",
+  "city": null,
+  "countryRegion": "オンライン",
+  "venueName": null,
+  "venueId": null,
+  "capacitySnapshot": null,
+  "setlistVariant": "DAY 2",
+  "status": "開催済",
+  "granularity": "公演単位",
+  "roleType": "メイン",
+  "organizer": null,
+  "videoRelease": null,
+  "verificationStatus": "公開資料で曲順を確認",
+  "sourceUrl": "https://blog.piapro.net/2021/12/a2112171.html",
+  "notes": "同年のDAY 1・DAY 2共通セットリスト。",
+  "recordUnit": "performance",
+  "setlistScope": "shared",
+  "i18n": {
+    "ja": {
+      "name": "初音ミク GALAXY LIVE 2021"
+    },
+    "zh": {
+      "name": "初音未来 GALAXY LIVE 2021"
+    },
+    "en": {
+      "name": "Hatsune Miku GALAXY LIVE 2021"
+    }
+  }
+}
