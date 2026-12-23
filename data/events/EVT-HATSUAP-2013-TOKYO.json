@@ -1,0 +1,38 @@
+{
+  "id": "EVT-HATSUAP-2013-TOKYO",
+  "seriesId": "SER-004",
+  "seriesName": "その他公式ライブ／出演",
+  "name": "夏祭初音鑑 東京公演",
+  "startDate": "2013-08-21",
+  "endDate": "2013-08-29",
+  "year": 2013,
+  "performanceType": "単独公演",
+  "startTime": null,
+  "city": "東京",
+  "countryRegion": "日本",
+  "venueName": "ベルサール秋葉原 B1F",
+  "venueId": null,
+  "capacitySnapshot": null,
+  "setlistVariant": "ライブ単位集計",
+  "status": "開催済",
+  "granularity": "ライブ単位",
+  "roleType": "メイン",
+  "organizer": null,
+  "videoRelease": null,
+  "verificationStatus": "公開資料で曲順を確認",
+  "sourceUrl": "https://prtimes.jp/main/html/rd/p/000000106.000007006.html",
+  "notes": "9 天共 38 场（平日 12:00 / 14:30 / 17:00 / 19:30 共 4 场，周六日 10:30 / 13:00 / 15:30 / 18:00 / 20:30 共 5 场）。没有可确认每场曲目与曲序的资料，故按会场汇总记录；各场差异未得到确认。曲序依据秋叶原公演映像作品的收录顺序。",
+  "recordUnit": "aggregate",
+  "setlistScope": "aggregate",
+  "i18n": {
+    "ja": {
+      "name": "夏祭初音鑑 東京公演"
+    },
+    "zh": {
+      "name": "夏祭初音鉴 东京"
+    },
+    "en": {
+      "name": "HATSUNE Appearance 2013 Tokyo"
+    }
+  }
+}
