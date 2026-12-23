@@ -82,7 +82,7 @@
     {
       "id": "EVT-GALAXY-2021-D2-S007",
       "eventId": "EVT-GALAXY-2021-D2",
-      "songId": "SONG-0491",
+      "songId": "SONG-0267",
       "sequence": 7,
       "sequenceStatus": "確認済み",
       "performedTitle": "ヒバナ -Reloaded-",
@@ -90,7 +90,7 @@
       "producer": "DECO*27, Rockwell",
       "performanceType": "miku_solo",
       "sourceUrl": "https://vocadb.net/L/9993",
-      "notes": null
+      "notes": "「ヒバナ」のReloaded版。"
     },
     {
       "id": "EVT-GALAXY-2021-D2-S008",

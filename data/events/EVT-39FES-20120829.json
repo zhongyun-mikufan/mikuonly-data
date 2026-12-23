@@ -1,0 +1,38 @@
+{
+  "id": "EVT-39FES-20120829",
+  "seriesId": "SER-004",
+  "seriesName": "その他公式ライブ／出演",
+  "name": "夏の終わりの39祭り",
+  "startDate": "2012-08-29",
+  "endDate": "2012-08-29",
+  "year": 2012,
+  "performanceType": "単独公演",
+  "startTime": "19:00",
+  "city": "横浜",
+  "countryRegion": "日本",
+  "venueName": "横浜赤レンガ倉庫 イベント広場",
+  "venueId": null,
+  "capacitySnapshot": null,
+  "setlistVariant": "単独公演",
+  "status": "開催済",
+  "granularity": "公演単位",
+  "roleType": "メイン",
+  "organizer": null,
+  "videoRelease": null,
+  "verificationStatus": "公開資料で曲順を確認",
+  "sourceUrl": "https://dengekionline.com/elem/000/000/528/528109/index-2.html",
+  "notes": "水と光と音のスペシャルステージ。",
+  "recordUnit": "performance",
+  "setlistScope": "exact",
+  "i18n": {
+    "ja": {
+      "name": "夏の終わりの39祭り"
+    },
+    "zh": {
+      "name": "夏末的39祭"
+    },
+    "en": {
+      "name": "Miku 39’s End of Summer Festival"
+    }
+  }
+}

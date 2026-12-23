@@ -1,0 +1,38 @@
+{
+  "id": "EVT-GALAXY-2020-D2",
+  "seriesId": "SER-004",
+  "seriesName": "その他公式ライブ／出演",
+  "name": "初音ミク GALAXY LIVE 2020",
+  "startDate": "2020-09-27",
+  "endDate": "2020-09-27",
+  "year": 2020,
+  "performanceType": "オンライン公演",
+  "startTime": "19:00",
+  "city": null,
+  "countryRegion": "オンライン",
+  "venueName": null,
+  "venueId": null,
+  "capacitySnapshot": null,
+  "setlistVariant": "DAY 2",
+  "status": "開催済",
+  "granularity": "公演単位",
+  "roleType": "メイン",
+  "organizer": null,
+  "videoRelease": null,
+  "verificationStatus": "公開資料で曲順を確認",
+  "sourceUrl": "https://www.crypton.co.jp/cfm/news/2020/09/03galaxylive2020",
+  "notes": "同年のDAY 1・DAY 2共通セットリスト。",
+  "recordUnit": "performance",
+  "setlistScope": "shared",
+  "i18n": {
+    "ja": {
+      "name": "初音ミク GALAXY LIVE 2020"
+    },
+    "zh": {
+      "name": "初音未来 GALAXY LIVE 2020"
+    },
+    "en": {
+      "name": "Hatsune Miku GALAXY LIVE 2020"
+    }
+  }
+}

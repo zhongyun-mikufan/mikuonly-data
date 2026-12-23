@@ -13,8 +13,58 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+        with:
+          fetch-depth: 2
+      - name: Summarize source files
+        if: github.event_name == 'pull_request'
+        env:
+          BASE_SHA: ${{ github.event.pull_request.base.sha }}
+        run: node scripts/pr-summary.mjs "$BASE_SHA" >> "$GITHUB_STEP_SUMMARY"
       - uses: actions/setup-node@v4
         with:
           node-version: "22"
+      - name: Reject tracked build outputs
+        run: test -z "$(git ls-files -- dist/)"
       - name: Build and validate
         run: npm run check
+
+      - name: Prepare release
+        if: github.event_name == 'push'
+        run: node scripts/release.mjs "$GITHUB_SHA"
+      - uses: actions/upload-artifact@v4
+        if: github.event_name == 'push'
+        with:
+          name: catalog
+          path: |
+            dist/catalog.json
+            dist/catalog.json.sha256
+            dist/manifest.json
+            dist/lyrics.json
+          if-no-files-found: error
+
+  release:
+    needs: validate
+    if: github.event_name == 'push' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          name: catalog
+          path: dist
+      - name: Publish once per main commit
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+        run: |
+          cd dist
+          sha256sum -c catalog.json.sha256
+          tag="catalog-$GITHUB_SHA"
+          if gh release view "$tag" >/dev/null 2>&1; then
+            echo "Release already exists, refusing to overwrite."
+            exit 0
+          fi
+          files=(catalog.json catalog.json.sha256 manifest.json)
+          if test -f lyrics.json; then files+=(lyrics.json); fi
+          gh release create "$tag" --target "$GITHUB_SHA" --title "$tag" --notes "Catalog from $GITHUB_SHA" "${files[@]}"
