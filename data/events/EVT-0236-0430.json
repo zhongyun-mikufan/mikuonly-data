@@ -16,7 +16,7 @@
   "setlistVariant": "単一公演",
   "status": "開催済",
   "granularity": "公演単位",
-  "roleType": "複数形式",
+  "roleType": "ゲスト",
   "organizer": "Project Circles実行委員会",
   "videoRelease": "円盤未収録",
   "verificationStatus": "フォルダ内集計資料を初音ミクWiki索引と照合",
