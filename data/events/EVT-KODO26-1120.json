@@ -16,7 +16,7 @@
   "setlistVariant": "夜公演",
   "status": "開催済",
   "granularity": "公演単位",
-  "roleType": "メイン",
+  "roleType": "ゲスト",
   "organizer": null,
   "videoRelease": null,
   "verificationStatus": "確認済み",
