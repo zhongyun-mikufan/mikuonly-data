@@ -8,6 +8,8 @@
     "name"
   ],
   "properties": {
+    "parentId": { "type": "string", "minLength": 1 },
+    "group": { "enum": ["live", "related"] },
     "id": {
       "type": "string",
       "minLength": 1

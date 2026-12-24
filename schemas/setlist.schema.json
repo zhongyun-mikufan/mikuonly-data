@@ -15,8 +15,10 @@
           "songId": { "type": "string", "minLength": 1 },
           "sequence": { "type": ["integer", "null"], "minimum": 1 },
           "performedTitle": { "type": "string", "minLength": 1 },
-          "performanceType": { "enum": ["miku_solo", "miku_collaboration", "other", "unknown"] }
+          "performanceType": { "enum": ["miku_solo", "miku_collaboration", "instrumental", "other", "unknown"] }
         },
+        "if": { "properties": { "performanceType": { "const": "instrumental" } } },
+        "then": { "properties": { "vocalsText": { "type": "null" } } },
         "additionalProperties": true
       }
     }

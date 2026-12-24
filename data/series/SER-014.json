@@ -1,0 +1,18 @@
+{
+  "id": "SER-014",
+  "slug": "hatsune-miku-symphony",
+  "name": "初音ミクシンフォニー",
+  "parentId": "SER-004",
+  "group": "related",
+  "i18n": {
+    "ja": {
+      "name": "初音ミクシンフォニー"
+    },
+    "zh": {
+      "name": "初音未来交响乐"
+    },
+    "en": {
+      "name": "Hatsune Miku Symphony"
+    }
+  }
+}

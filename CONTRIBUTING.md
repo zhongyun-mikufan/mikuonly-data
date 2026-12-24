@@ -37,6 +37,21 @@ MikuOnly Data 希望尽可能保留**可验证、可追溯、不过度推测**�
 2. `i18n.zh.title` 不得包含平假名或片假名；没有稳定中文译名时，应以对应英文名替代假名部分。只有确认完全没有可用中英文译名时，才可完整保留 canonical 日文原题，不得生成中日文混合标题。
 3. `i18n.en.title` 不得包含汉字、平假名或片假名，应使用英文字母表示；数字、标点和 `☆`、`・` 等无需翻译的特殊符号可以保留。
 
+### 相关演出
+
+「其他官方演唱会／出演」（`SER-004`）下有两个相关演出子系列。场次的 `seriesId` 和 `seriesName` 请填写对应子系列的 ID 和原名。
+
+| seriesName | seriesId |
+| --- | --- |
+| [初音ミクシンフォニー](data/series/SER-014.json) | `SER-014` |
+| [Project Circles Live](data/series/SER-015.json) | `SER-015` |
+
+系列文件中的 `parentId` 指向父系列，`group` 为 `related`。相关演出保留歌单和参加履历，不计入常规 Live 统计。
+
+- 初音未来交响乐收录官方公演，包括没有歌唱或角色影像的场次。按实际场次分别记录，建议按年份分批提交。尚未公布曲目的场次请保留空歌单（`tracks: []`）。
+- 复用已有 `songId`。按当场实际演奏填写歌单曲目的 `performanceType`。确认没有人声时填 `instrumental`，`vocalsText` 填 `null` 或省略。可参考[《新人類》的钢琴独奏记录](data/setlists/EVT-0236-0504.json)。
+- 歌唱情况不明时填 `unknown`。曲序未确认时 `sequence` 填 `null`。歌唱与角色影像分别核实，可在 `notes` 说明影像情况。请在 PR 中附上对应场次的来源。
+
 ### 关于删除
 
 已公开的公演、歌曲或会场记录不会因为社区同步而自动删除。  
@@ -87,6 +102,14 @@ merge 後も、本番公開前に MikuOnly 側で draft / validation / publish �
 
 楽曲名のローカライズでは、英語で命名された canonical title は中国語・英語とも原題をそのまま使用できます。`i18n.zh.title` に平仮名・片仮名を含めず、安定した中国語訳がない場合は該当部分を英語名に置き換えます。利用可能な中国語名・英語名がまったく確認できない場合に限り、canonical の日本語原題全体を保持できます。中日混在の題名は作りません。`i18n.en.title` は漢字・平仮名・片仮名を含めず、英字で表記します（数字・句読点・記号は保持可能です）。
 
+### 関連公演
+
+「その他公式ライブ／出演」（`SER-004`）の下に、[初音ミクシンフォニー](data/series/SER-014.json)（`SER-014`）と [Project Circles Live](data/series/SER-015.json)（`SER-015`）があります。各公演の `seriesId` と `seriesName` にはサブシリーズの ID と正式名称を記入してください。シリーズファイルでは `parentId` が親シリーズを指し、`group` は `related` です。セットリストと参加履歴は保存されますが、通常のライブ統計からは除外されます。
+
+- 初音ミクシンフォニーは、歌唱やキャラクター映像がない公演も含めて公式公演を収録します。公演ごとに記録し、年ごとの PR を推奨します。曲目が未発表なら `tracks: []` とします。
+- 既存の `songId` を再利用し、当日の演奏に基づいて曲ごとの `performanceType` を設定します。歌唱がないと確認できた場合は `instrumental` とし、`vocalsText` は `null` または省略とします。[「新人類」のピアノ独奏例](data/setlists/EVT-0236-0504.json)も参照してください。
+- 歌唱が未確認なら `unknown`、曲順が未確認なら `sequence` は `null` とします。映像の有無は歌唱と別に確認し、必要に応じて `notes` に記載してください。PR には各公演の出典を添えてください。
+
 ### 削除について
 
 公開済みの公演・楽曲・会場レコードは、コミュニティ同期だけでは自動削除されません。  
@@ -136,6 +159,14 @@ After merge, the data still goes through MikuOnly's separate draft / validation 
 Files under `data/songs/`, `data/series/`, `data/events/`, and `data/venues/` may provide display strings in `i18n.ja`, `i18n.zh`, and `i18n.en`. The original `title` / `name` / `city` / `countryRegion` remains canonical data and should not be overwritten merely to translate it. Songs localize `title`, Series and Events localize `name`, and Venues localize `name`, `city`, and `countryRegion`. Translations may be incomplete; missing values fall back to canonical data. Normal setlist titles resolve through the referenced `songId`; only performance-specific versions should retain distinct `performedTitle` values.
 
 Song-title localization follows three additional rules. An English canonical title may be retained unchanged for both Chinese and English instead of being translated merely to make the strings differ. `i18n.zh.title` must not contain hiragana or katakana; use the corresponding English name where no stable Chinese rendering exists. The complete canonical Japanese title may be retained only when no usable Chinese or English name can be verified; do not construct mixed Chinese/Japanese titles. `i18n.en.title` must not contain Han characters, hiragana, or katakana and should use Latin letters; numbers, punctuation, and non-translatable symbols may remain.
+
+### Related performances
+
+Under Other Official Live Events / Appearances (`SER-004`), use the subseries ID and canonical name for each event’s `seriesId` and `seriesName`. Use [初音ミクシンフォニー](data/series/SER-014.json) (`SER-014`) for Hatsune Miku Symphony and [Project Circles Live](data/series/SER-015.json) (`SER-015`) for Project Circles. Each series file points to its parent via `parentId` and sets `group` to `related`. Setlists and attendance history remain available. These shows are excluded from regular live statistics.
+
+- Include official Symphony shows even when they have no vocals or character visuals. Record each show separately. PRs by year are welcome. Leave unannounced setlists empty (`tracks: []`).
+- Reuse existing `songId` values. Set each track’s `performanceType` based on the actual performance. For confirmed instrumental performances, use `instrumental` and set `vocalsText` to `null` or omit it. See the [piano solo of 新人類](data/setlists/EVT-0236-0504.json).
+- Use `unknown` for unconfirmed vocals and `null` for an unknown `sequence`. Verify character visuals separately and describe them in `notes` when relevant. Cite sources for each show in the PR.
 
 ### Deletions
 

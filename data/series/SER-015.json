@@ -1,0 +1,18 @@
+{
+  "id": "SER-015",
+  "slug": "project-circles-live",
+  "name": "Project Circles Live",
+  "parentId": "SER-004",
+  "group": "related",
+  "i18n": {
+    "ja": {
+      "name": "Project Circles Live"
+    },
+    "zh": {
+      "name": "Project Circles Live"
+    },
+    "en": {
+      "name": "Project Circles Live"
+    }
+  }
+}
