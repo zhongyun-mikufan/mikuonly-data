@@ -2,6 +2,45 @@
   "eventId": "EVT-0236-0501-A1",
   "tracks": [
     {
+      "id": "EVT-0236-0501-A1-94111",
+      "eventId": "EVT-0236-0501-A1",
+      "songId": "SONG-0528",
+      "sequence": null,
+      "sequenceStatus": "確認済み",
+      "performedTitle": "マネマネサイコトロピック",
+      "vocalsText": "初音ミク",
+      "producer": "かいりきベア",
+      "performanceType": "miku_solo",
+      "sourceUrl": "https://x.com/kairiki_bear/status/2050181613557084616",
+      "notes": "かいりきベア段第 11 首。现场观众确认本场由初音ミク独唱。アイア与初音ミク同台，仅作为舞台形象出现。原曲由 GUMI 演唱，见 https://w.atwiki.jp/hmiku/pages/26463.html"
+    },
+    {
+      "id": "EVT-0236-0501-A1-94112",
+      "eventId": "EVT-0236-0501-A1",
+      "songId": "SONG-0529",
+      "sequence": null,
+      "sequenceStatus": "確認済み",
+      "performedTitle": "バグ",
+      "vocalsText": "初音ミク",
+      "producer": "かいりきベア",
+      "performanceType": "miku_solo",
+      "sourceUrl": "https://x.com/kairiki_bear/status/2050181613557084616",
+      "notes": "かいりきベア段第 12 首。现场观众确认初音ミク单独登场。"
+    },
+    {
+      "id": "EVT-0236-0501-A1-94113",
+      "eventId": "EVT-0236-0501-A1",
+      "songId": "SONG-0530",
+      "sequence": null,
+      "sequenceStatus": "確認済み",
+      "performedTitle": "失敗作少女",
+      "vocalsText": "初音ミク",
+      "producer": "かいりきベア",
+      "performanceType": "miku_solo",
+      "sourceUrl": "https://x.com/kairiki_bear/status/2050181613557084616",
+      "notes": "かいりきベア段第 13 首。现场观众确认初音ミク单独登场。"
+    },
+    {
       "id": "EVT-0236-0501-A1-94101",
       "eventId": "EVT-0236-0501-A1",
       "songId": "SONG-0230",
@@ -11,8 +50,8 @@
       "vocalsText": "初音ミク",
       "producer": "かいりきベア",
       "performanceType": "miku_solo",
-      "sourceUrl": "https://vocafro.hatenablog.com/entry/2026/05/04/155522",
-      "notes": "观众报告为当日最终曲；整体曲顺未公开，故不编号。"
+      "sourceUrl": "https://x.com/kairiki_bear/status/2050181613557084616",
+      "notes": "かいりきベア段第 14 首。现场观众确认初音ミク单独登场。另见 https://vocafro.hatenablog.com/entry/2026/05/04/155522"
     }
   ]
 }
