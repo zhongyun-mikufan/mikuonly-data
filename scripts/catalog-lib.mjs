@@ -29,7 +29,7 @@ export async function loadSourceCatalog() {
   const songs = songFiles.map(({ value }) => value);
   const venues = venueFiles.map(({ value }) => value);
   const eventSongs = setlistFiles.flatMap(({ value }) =>
-    value.tracks.map((track, index) => ({ ...track, eventId: value.eventId, importOrder: index + 1, performerIds: performersFor(track.vocalsText, meta.performers) })),
+    value.tracks.map((track, index) => ({ ...track, eventId: value.eventId, importOrder: index + 1, performerIds: track.performanceType === "instrumental" ? [] : performersFor(track.vocalsText, meta.performers) })),
   );
 
   const rowsByEvent = new Map();
@@ -46,6 +46,7 @@ export async function loadSourceCatalog() {
     event.mikuTrackCount = rows.filter((row) => row.performerIds.includes("PER-01")).length;
     event.mikuSoloTrackCount = rows.filter((row) => row.performanceType === "miku_solo").length;
     event.mikuCollaborationTrackCount = rows.filter((row) => row.performanceType === "miku_collaboration").length;
+    event.instrumentalTrackCount = rows.filter(row => row.performanceType === "instrumental").length;
     event.otherTrackCount = rows.filter((row) => row.performanceType === "other").length;
     event.unknownTrackCount = rows.filter((row) => row.performanceType === "unknown").length;
     event.mikuRatio = rows.length ? event.mikuTrackCount / rows.length : null;
@@ -56,8 +57,10 @@ export async function loadSourceCatalog() {
   }
 
   const eventById = new Map(events.map((event) => [event.id, event]));
+  const related = new Set(series.filter(item => item.group === "related").map(item => item.id));
+  const liveRows = eventSongs.filter(row => !related.has(eventById.get(row.eventId)?.seriesId));
   for (const song of songs) {
-    const rows = eventSongs.filter((row) => row.songId === song.id);
+    const rows = liveRows.filter((row) => row.songId === song.id);
     const solo = rows.filter((row) => row.performanceType === "miku_solo");
     const dates = rows.map((row) => eventById.get(row.eventId)?.startDate).filter(Boolean).sort();
     const soloDates = solo.map((row) => eventById.get(row.eventId)?.startDate).filter(Boolean).sort();
@@ -150,7 +153,7 @@ export function validateCatalog(catalog, sourceFiles) {
   const eventIds = new Set(catalog.events.map((item) => item.id));
   const songIds = new Set(catalog.songs.map((item) => item.id));
   const venueIds = new Set(catalog.venues.map((item) => item.id));
-  const allowedPerformanceTypes = new Set(["miku_solo", "miku_collaboration", "other", "unknown"]);
+  const allowedPerformanceTypes = new Set(["miku_solo", "miku_collaboration", "instrumental", "other", "unknown"]);
 
   const allowedLocales = new Set(["ja", "zh", "en"]);
   const kanaCharacters = /[\p{Script=Hiragana}\p{Script=Katakana}]/u;
@@ -171,6 +174,10 @@ export function validateCatalog(catalog, sourceFiles) {
   };
   for (const item of catalog.series) {
     if (!item.name?.trim()) errors.push(`series ${item.id}: missing name`);
+    if (item.parentId !== undefined && !catalog.series.some((parent) => parent.id === item.parentId && parent.parentId === undefined)) {
+      errors.push("invalid series parent: " + item.id);
+    }
+    if (item.group !== undefined && !["live", "related"].includes(item.group)) errors.push("invalid series group: " + item.id);
     validateI18n("series", item, ["name"]);
   }
   for (const item of catalog.songs) {
@@ -204,6 +211,7 @@ export function validateCatalog(catalog, sourceFiles) {
     if (!eventIds.has(row.eventId)) errors.push(`setlist item ${row.id}: unknown event ${row.eventId}`);
     if (!songIds.has(row.songId)) errors.push(`setlist item ${row.id}: unknown song ${row.songId}`);
     if (!allowedPerformanceTypes.has(row.performanceType)) errors.push(`setlist item ${row.id}: invalid performanceType`);
+    if (row.performanceType === "instrumental" && row.vocalsText != null) errors.push("instrumental track cannot have vocalsText: " + row.id);
     if (!row.performedTitle?.trim()) errors.push(`setlist item ${row.id}: missing performedTitle`);
     if (row.sequence !== null) {
       if (!Number.isInteger(row.sequence) || row.sequence < 1) errors.push(`setlist item ${row.id}: invalid sequence`);
