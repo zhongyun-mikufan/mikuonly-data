@@ -1,0 +1,18 @@
+{
+  "id": "SONG-0543",
+  "title": "耳のあるロボットの唄",
+  "englishTitle": "Song of the Ear Robot",
+  "vocalsText": "重音テト",
+  "producer": "耳ロボP",
+  "i18n": {
+    "ja": {
+      "title": "耳のあるロボットの唄"
+    },
+    "zh": {
+      "title": "有耳朵的机器人之歌"
+    },
+    "en": {
+      "title": "Song of the Ear Robot"
+    }
+  }
+}

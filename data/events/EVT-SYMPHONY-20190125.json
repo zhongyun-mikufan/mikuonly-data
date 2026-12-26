@@ -1,0 +1,38 @@
+{
+  "id": "EVT-SYMPHONY-20190125",
+  "seriesId": "SER-014",
+  "seriesName": "初音ミクシンフォニー",
+  "name": "初音ミクシンフォニー 2018-2019",
+  "startDate": "2019-01-25",
+  "endDate": "2019-01-25",
+  "year": 2019,
+  "performanceType": "単独公演",
+  "startTime": "19:00",
+  "city": "大阪",
+  "countryRegion": "日本",
+  "venueName": "オリックス劇場",
+  "venueId": null,
+  "capacitySnapshot": null,
+  "setlistVariant": "単独公演",
+  "status": "開催済",
+  "granularity": "公演単位",
+  "roleType": "メイン",
+  "organizer": null,
+  "videoRelease": null,
+  "verificationStatus": "確認済み",
+  "sourceUrl": "https://x.com/mikusymphony/status/1039821495172624384",
+  "notes": "セットリスト（26曲）：https://w.atwiki.jp/hmiku/pages/80287.html",
+  "recordUnit": "performance",
+  "setlistScope": "exact",
+  "i18n": {
+    "ja": {
+      "name": "初音ミクシンフォニー 2018-2019"
+    },
+    "zh": {
+      "name": "初音未来交响乐 2018-2019"
+    },
+    "en": {
+      "name": "Hatsune Miku Symphony 2018-2019"
+    }
+  }
+}

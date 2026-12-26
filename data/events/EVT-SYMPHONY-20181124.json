@@ -1,0 +1,38 @@
+{
+  "id": "EVT-SYMPHONY-20181124",
+  "seriesId": "SER-014",
+  "seriesName": "初音ミクシンフォニー",
+  "name": "初音ミクシンフォニー 2018-2019",
+  "startDate": "2018-11-24",
+  "endDate": "2018-11-24",
+  "year": 2018,
+  "performanceType": "単独公演",
+  "startTime": "18:00",
+  "city": "横浜",
+  "countryRegion": "日本",
+  "venueName": "パシフィコ横浜 国立大ホール",
+  "venueId": null,
+  "capacitySnapshot": null,
+  "setlistVariant": "単独公演",
+  "status": "開催済",
+  "granularity": "公演単位",
+  "roleType": "メイン",
+  "organizer": null,
+  "videoRelease": null,
+  "verificationStatus": "確認済み",
+  "sourceUrl": "https://x.com/mikusymphony/status/1066122486708764672",
+  "notes": "17:00開場、18:00開演。演奏：東京フィルハーモニー交響楽団。指揮：栗田博文。セットリスト（25曲）：https://w.atwiki.jp/hmiku/pages/80287.html",
+  "recordUnit": "performance",
+  "setlistScope": "exact",
+  "i18n": {
+    "ja": {
+      "name": "初音ミクシンフォニー 2018-2019"
+    },
+    "zh": {
+      "name": "初音未来交响乐 2018-2019"
+    },
+    "en": {
+      "name": "Hatsune Miku Symphony 2018-2019"
+    }
+  }
+}
