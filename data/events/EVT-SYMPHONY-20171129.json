@@ -1,0 +1,38 @@
+{
+  "id": "EVT-SYMPHONY-20171129",
+  "seriesId": "SER-014",
+  "seriesName": "初音ミクシンフォニー",
+  "name": "初音ミクシンフォニー 2017",
+  "startDate": "2017-11-29",
+  "endDate": "2017-11-29",
+  "year": 2017,
+  "performanceType": "単独公演",
+  "startTime": "19:00",
+  "city": "東京",
+  "countryRegion": "日本",
+  "venueName": "東京国際フォーラム・ホールA",
+  "venueId": null,
+  "capacitySnapshot": null,
+  "setlistVariant": "単独公演",
+  "status": "開催済",
+  "granularity": "公演単位",
+  "roleType": "メイン",
+  "organizer": null,
+  "videoRelease": null,
+  "verificationStatus": "確認済み",
+  "sourceUrl": "https://x.com/mikusymphony/status/935693687937384448",
+  "notes": "18:00開場、19:00開演。演奏：東京フィルハーモニー交響楽団。セットリスト（29曲）：https://w.atwiki.jp/hmiku/pages/80237.html",
+  "recordUnit": "performance",
+  "setlistScope": "exact",
+  "i18n": {
+    "ja": {
+      "name": "初音ミクシンフォニー 2017"
+    },
+    "zh": {
+      "name": "初音未来交响乐 2017"
+    },
+    "en": {
+      "name": "Hatsune Miku Symphony 2017"
+    }
+  }
+}
