@@ -1,0 +1,38 @@
+{
+  "id": "EVT-SYMPHONY-20160826",
+  "seriesId": "SER-014",
+  "seriesName": "初音ミクシンフォニー",
+  "name": "初音ミクシンフォニー 2016",
+  "startDate": "2016-08-26",
+  "endDate": "2016-08-26",
+  "year": 2016,
+  "performanceType": "単独公演",
+  "startTime": "19:00",
+  "city": "東京",
+  "countryRegion": "日本",
+  "venueName": "東京国際フォーラム・ホールA",
+  "venueId": null,
+  "capacitySnapshot": null,
+  "setlistVariant": "単独公演",
+  "status": "開催済",
+  "granularity": "公演単位",
+  "roleType": "メイン",
+  "organizer": null,
+  "videoRelease": null,
+  "verificationStatus": "確認済み",
+  "sourceUrl": "https://x.com/mikusymphony/status/1960300856122716609",
+  "notes": "18:00開場、19:00開演。演奏：東京フィルハーモニー交響楽団。全17曲（メドレー展開後29曲）。曲順：https://wmg.jp/hatsune-miku-symphony/discography/17363 歌唱：https://w.atwiki.jp/mikusymphony/pages/11.html",
+  "recordUnit": "performance",
+  "setlistScope": "exact",
+  "i18n": {
+    "ja": {
+      "name": "初音ミクシンフォニー 2016"
+    },
+    "zh": {
+      "name": "初音未来交响乐 2016"
+    },
+    "en": {
+      "name": "Hatsune Miku Symphony 2016"
+    }
+  }
+}
