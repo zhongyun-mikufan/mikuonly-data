@@ -1,0 +1,18 @@
+{
+  "id": "SONG-0569",
+  "title": "シネマ",
+  "englishTitle": "Cinema",
+  "vocalsText": "初音ミク",
+  "producer": "Ayase",
+  "i18n": {
+    "ja": {
+      "title": "シネマ"
+    },
+    "zh": {
+      "title": "电影"
+    },
+    "en": {
+      "title": "Cinema"
+    }
+  }
+}
