@@ -1,0 +1,38 @@
+{
+  "id": "EVT-SYMPHONY-20231223",
+  "seriesId": "SER-014",
+  "seriesName": "初音ミクシンフォニー",
+  "name": "初音ミクシンフォニー 2023",
+  "startDate": "2023-12-23",
+  "endDate": "2023-12-23",
+  "year": 2023,
+  "performanceType": "単独公演",
+  "startTime": "18:00",
+  "city": "神戸",
+  "countryRegion": "日本",
+  "venueName": "神戸国際会館",
+  "venueId": null,
+  "capacitySnapshot": null,
+  "setlistVariant": "単独公演",
+  "status": "開催済",
+  "granularity": "公演単位",
+  "roleType": "メイン",
+  "organizer": null,
+  "videoRelease": null,
+  "verificationStatus": "確認済み",
+  "sourceUrl": "https://www.promax.co.jp/archives/event/202311598",
+  "notes": "演奏：大阪フィルハーモニー交響楽団。指揮：栗田博文。合唱：三田少年少女合唱団。セットリスト（26曲）：https://w.atwiki.jp/hmiku/pages/80537.html。開演時刻：https://x.com/mikusymphony/status/1733049233174110503",
+  "recordUnit": "performance",
+  "setlistScope": "exact",
+  "i18n": {
+    "ja": {
+      "name": "初音ミクシンフォニー 2023"
+    },
+    "zh": {
+      "name": "初音未来交响乐 2023"
+    },
+    "en": {
+      "name": "Hatsune Miku Symphony 2023"
+    }
+  }
+}
