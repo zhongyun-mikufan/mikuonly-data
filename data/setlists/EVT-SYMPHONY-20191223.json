@@ -12,7 +12,7 @@
       "producer": "ぼーかりおどP(noa)",
       "performanceType": "miku_solo",
       "sourceUrl": "https://w.atwiki.jp/hmiku/pages/80354.html",
-      "notes": "NHK東京児童合唱団がコーラスで参加。"
+      "notes": null
     },
     {
       "id": "EVT-SYMPHONY-20191223-02",
@@ -64,7 +64,7 @@
       "producer": "ジミーサムP",
       "performanceType": "other",
       "sourceUrl": "https://w.atwiki.jp/hmiku/pages/80354.html",
-      "notes": "NHK東京児童合唱団がコーラスで参加。"
+      "notes": null
     },
     {
       "id": "EVT-SYMPHONY-20191223-06",
@@ -294,11 +294,11 @@
       "sequence": 23,
       "sequenceStatus": "確認済み",
       "performedTitle": "星のカケラ",
-      "vocalsText": "初音ミク, NHK東京児童合唱団",
+      "vocalsText": "初音ミク",
       "producer": "平沢栄司",
-      "performanceType": "miku_collaboration",
+      "performanceType": "unknown",
       "sourceUrl": "https://w.atwiki.jp/hmiku/pages/80354.html",
-      "notes": null
+      "notes": "初音ミクの歌唱は確認済み。合唱団の参加の有無と役割は不明。"
     },
     {
       "id": "EVT-SYMPHONY-20191223-24",
@@ -311,7 +311,7 @@
       "producer": "ふわりP",
       "performanceType": "miku_collaboration",
       "sourceUrl": "https://w.atwiki.jp/hmiku/pages/80354.html",
-      "notes": "NHK東京児童合唱団がコーラスで参加。"
+      "notes": null
     },
     {
       "id": "EVT-SYMPHONY-20191223-25",
@@ -337,7 +337,7 @@
       "producer": "Dios/シグナルP",
       "performanceType": "miku_collaboration",
       "sourceUrl": "https://w.atwiki.jp/hmiku/pages/80354.html",
-      "notes": "アンコール E2。NHK東京児童合唱団がコーラスで参加。"
+      "notes": "アンコール E2。"
     },
     {
       "id": "EVT-SYMPHONY-20191223-27",
@@ -350,7 +350,7 @@
       "producer": "シンP",
       "performanceType": "miku_collaboration",
       "sourceUrl": "https://w.atwiki.jp/hmiku/pages/80354.html",
-      "notes": "アンコール E3。NHK東京児童合唱団がコーラスで参加。"
+      "notes": "アンコール E3。"
     },
     {
       "id": "EVT-SYMPHONY-20191223-28",
@@ -363,7 +363,7 @@
       "producer": "とくP",
       "performanceType": "miku_solo",
       "sourceUrl": "https://w.atwiki.jp/hmiku/pages/80354.html",
-      "notes": "アンコール E4。NHK東京児童合唱団がコーラスで参加。"
+      "notes": "アンコール E4。"
     }
   ]
 }
