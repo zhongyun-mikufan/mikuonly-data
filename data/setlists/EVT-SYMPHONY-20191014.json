@@ -12,7 +12,7 @@
       "producer": "ぼーかりおどP(noa)",
       "performanceType": "miku_solo",
       "sourceUrl": "https://wmg.jp/hatsune-miku-symphony/discography/21800",
-      "notes": null
+      "notes": "NHK東京児童合唱団がコーラスで参加。"
     },
     {
       "id": "EVT-SYMPHONY-20191014-02",
@@ -64,7 +64,7 @@
       "producer": "ジミーサムP",
       "performanceType": "other",
       "sourceUrl": "https://wmg.jp/hatsune-miku-symphony/discography/21800",
-      "notes": null
+      "notes": "NHK東京児童合唱団がコーラスで参加。"
     },
     {
       "id": "EVT-SYMPHONY-20191014-06",
@@ -307,11 +307,11 @@
       "sequence": 24,
       "sequenceStatus": "確認済み",
       "performedTitle": "たいせつなこと",
-      "vocalsText": "初音ミク, 鏡音リン, 鏡音レン, 巡音ルカ, MEIKO, KAITO, 重音テト",
+      "vocalsText": "初音ミク, 鏡音リン, 鏡音レン, 巡音ルカ, KAITO, MEIKO, 重音テト",
       "producer": "ふわりP",
       "performanceType": "miku_collaboration",
       "sourceUrl": "https://wmg.jp/hatsune-miku-symphony/discography/21800",
-      "notes": null
+      "notes": "NHK東京児童合唱団がコーラスで参加。"
     },
     {
       "id": "EVT-SYMPHONY-20191014-25",
@@ -337,7 +337,7 @@
       "producer": "Dios/シグナルP",
       "performanceType": "miku_collaboration",
       "sourceUrl": "https://wmg.jp/hatsune-miku-symphony/discography/21800",
-      "notes": "アンコール E2"
+      "notes": "アンコール E2。NHK東京児童合唱団がコーラスで参加。"
     },
     {
       "id": "EVT-SYMPHONY-20191014-27",
@@ -350,7 +350,7 @@
       "producer": "シンP",
       "performanceType": "miku_collaboration",
       "sourceUrl": "https://wmg.jp/hatsune-miku-symphony/discography/21800",
-      "notes": "アンコール E3"
+      "notes": "アンコール E3。NHK東京児童合唱団がコーラスで参加。"
     },
     {
       "id": "EVT-SYMPHONY-20191014-28",
@@ -363,7 +363,7 @@
       "producer": "とくP",
       "performanceType": "miku_solo",
       "sourceUrl": "https://wmg.jp/hatsune-miku-symphony/discography/21800",
-      "notes": "アンコール E4"
+      "notes": "アンコール E4。NHK東京児童合唱団がコーラスで参加。"
     }
   ]
 }
