@@ -190,11 +190,11 @@
       "sequence": 15,
       "sequenceStatus": "確認済み",
       "performedTitle": "Connecting",
-      "vocalsText": null,
+      "vocalsText": "初音ミク, 鏡音リン, 鏡音レン, 巡音ルカ, KAITO, MEIKO",
       "producer": "halyosy",
-      "performanceType": "unknown",
+      "performanceType": "miku_collaboration",
       "sourceUrl": "https://w.atwiki.jp/hmiku/pages/80404.html",
-      "notes": "歌唱あり。公演時の歌唱者は未確認。"
+      "notes": null
     },
     {
       "id": "EVT-SYMPHONY-20201127-16",
