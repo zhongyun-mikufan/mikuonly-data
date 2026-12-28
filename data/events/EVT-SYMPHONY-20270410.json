@@ -1,0 +1,38 @@
+{
+  "id": "EVT-SYMPHONY-20270410",
+  "seriesId": "SER-014",
+  "seriesName": "初音ミクシンフォニー",
+  "name": "初音ミクシンフォニー 2027 featuring 39ch",
+  "startDate": "2027-04-10",
+  "endDate": "2027-04-10",
+  "year": 2027,
+  "performanceType": "単独公演",
+  "startTime": "14:30",
+  "city": "東京",
+  "countryRegion": "日本",
+  "venueName": "東京オペラシティ コンサートホール",
+  "venueId": null,
+  "capacitySnapshot": null,
+  "setlistVariant": "単独公演",
+  "status": "開催予定",
+  "granularity": "公演単位",
+  "roleType": "メイン",
+  "organizer": null,
+  "videoRelease": null,
+  "verificationStatus": "日程確認済み",
+  "sourceUrl": "https://sp.wmg.jp/mikusymphony/2027featuring39ch/",
+  "notes": "演奏：東京フィルハーモニー交響楽団。歌唱・映像演出なし。",
+  "recordUnit": "performance",
+  "setlistScope": "none",
+  "i18n": {
+    "ja": {
+      "name": "初音ミクシンフォニー 2027 featuring 39ch"
+    },
+    "zh": {
+      "name": "初音未来交响乐 2027 featuring 39ch"
+    },
+    "en": {
+      "name": "Hatsune Miku Symphony 2027 featuring 39ch"
+    }
+  }
+}
