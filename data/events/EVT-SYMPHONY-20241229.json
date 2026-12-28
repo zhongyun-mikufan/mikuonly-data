@@ -1,0 +1,38 @@
+{
+  "id": "EVT-SYMPHONY-20241229",
+  "seriesId": "SER-014",
+  "seriesName": "初音ミクシンフォニー",
+  "name": "初音ミクシンフォニー 2024",
+  "startDate": "2024-12-29",
+  "endDate": "2024-12-29",
+  "year": 2024,
+  "performanceType": "単独公演",
+  "startTime": "18:00",
+  "city": "神戸",
+  "countryRegion": "日本",
+  "venueName": "神戸国際会館",
+  "venueId": null,
+  "capacitySnapshot": null,
+  "setlistVariant": "単独公演",
+  "status": "開催済",
+  "granularity": "公演単位",
+  "roleType": "メイン",
+  "organizer": null,
+  "videoRelease": null,
+  "verificationStatus": "確認済み",
+  "sourceUrl": "https://w.atwiki.jp/hmiku/pages/80641.html",
+  "notes": "演奏：関西フィルハーモニー管弦楽団。セットリスト（22曲）：https://w.atwiki.jp/hmiku/pages/80641.html。開演時刻：https://vocadb.net/E/8035",
+  "recordUnit": "performance",
+  "setlistScope": "exact",
+  "i18n": {
+    "ja": {
+      "name": "初音ミクシンフォニー 2024"
+    },
+    "zh": {
+      "name": "初音未来交响乐 2024"
+    },
+    "en": {
+      "name": "Hatsune Miku Symphony 2024"
+    }
+  }
+}
