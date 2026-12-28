@@ -1,0 +1,38 @@
+{
+  "id": "EVT-SYMPHONY-20210920-N",
+  "seriesId": "SER-014",
+  "seriesName": "初音ミクシンフォニー",
+  "name": "初音ミクシンフォニー 2021",
+  "startDate": "2021-09-20",
+  "endDate": "2021-09-20",
+  "year": 2021,
+  "performanceType": "単独公演",
+  "startTime": "18:00",
+  "city": "横浜",
+  "countryRegion": "日本",
+  "venueName": "横浜国際平和会議場",
+  "venueId": null,
+  "capacitySnapshot": null,
+  "setlistVariant": "単独公演",
+  "status": "開催済",
+  "granularity": "公演単位",
+  "roleType": "メイン",
+  "organizer": null,
+  "videoRelease": null,
+  "verificationStatus": "確認済み",
+  "sourceUrl": "https://w.atwiki.jp/hmiku/pages/80422.html",
+  "notes": "セットリスト（20曲）：https://w.atwiki.jp/hmiku/pages/80422.html",
+  "recordUnit": "performance",
+  "setlistScope": "exact",
+  "i18n": {
+    "ja": {
+      "name": "初音ミクシンフォニー 2021"
+    },
+    "zh": {
+      "name": "初音未来交响乐 2021"
+    },
+    "en": {
+      "name": "Hatsune Miku Symphony 2021"
+    }
+  }
+}
