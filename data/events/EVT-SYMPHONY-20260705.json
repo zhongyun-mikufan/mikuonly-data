@@ -1,0 +1,38 @@
+{
+  "id": "EVT-SYMPHONY-20260705",
+  "seriesId": "SER-014",
+  "seriesName": "初音ミクシンフォニー",
+  "name": "初音ミクシンフォニー 2026",
+  "startDate": "2026-07-05",
+  "endDate": "2026-07-05",
+  "year": 2026,
+  "performanceType": "単独公演",
+  "startTime": "19:00",
+  "city": "東京",
+  "countryRegion": "日本",
+  "venueName": "サントリーホール",
+  "venueId": null,
+  "capacitySnapshot": null,
+  "setlistVariant": "単独公演",
+  "status": "開催済",
+  "granularity": "公演単位",
+  "roleType": "メイン",
+  "organizer": null,
+  "videoRelease": null,
+  "verificationStatus": "確認済み",
+  "sourceUrl": "https://w.atwiki.jp/hmiku/pages/80458.html",
+  "notes": "演奏：東京フィルハーモニー交響楽団。セットリスト（19曲）：https://w.atwiki.jp/hmiku/pages/80458.html。開場 18:00、開演 19:00（日本時間）：https://x.com/mikusymphony/status/2019939510478676127",
+  "recordUnit": "performance",
+  "setlistScope": "exact",
+  "i18n": {
+    "ja": {
+      "name": "初音ミクシンフォニー 2026"
+    },
+    "zh": {
+      "name": "初音未来交响乐 2026"
+    },
+    "en": {
+      "name": "Hatsune Miku Symphony 2026"
+    }
+  }
+}

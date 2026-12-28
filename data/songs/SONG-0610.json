@@ -1,0 +1,18 @@
+{
+  "id": "SONG-0610",
+  "title": "開演",
+  "englishTitle": "Curtain Up",
+  "vocalsText": "初音ミク",
+  "producer": "まらしぃ",
+  "i18n": {
+    "ja": {
+      "title": "開演"
+    },
+    "zh": {
+      "title": "开演"
+    },
+    "en": {
+      "title": "Curtain Up"
+    }
+  }
+}
