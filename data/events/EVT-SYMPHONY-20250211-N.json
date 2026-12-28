@@ -1,0 +1,38 @@
+{
+  "id": "EVT-SYMPHONY-20250211-N",
+  "seriesId": "SER-014",
+  "seriesName": "初音ミクシンフォニー",
+  "name": "初音ミクシンフォニー 2025",
+  "startDate": "2025-02-11",
+  "endDate": "2025-02-11",
+  "year": 2025,
+  "performanceType": "夜公演",
+  "startTime": "18:30",
+  "city": "札幌",
+  "countryRegion": "日本",
+  "venueName": "札幌コンサートホール Kitara",
+  "venueId": null,
+  "capacitySnapshot": null,
+  "setlistVariant": "夜公演",
+  "status": "開催済",
+  "granularity": "公演単位",
+  "roleType": "メイン",
+  "organizer": null,
+  "videoRelease": null,
+  "verificationStatus": "確認済み",
+  "sourceUrl": "https://blog.piapro.net/2024/11/im24111901.html",
+  "notes": "演奏：札幌交響楽団。セットリスト（25曲）：https://w.atwiki.jp/hmiku/pages/80551.html",
+  "recordUnit": "performance",
+  "setlistScope": "exact",
+  "i18n": {
+    "ja": {
+      "name": "初音ミクシンフォニー 2025"
+    },
+    "zh": {
+      "name": "初音未来交响乐 2025"
+    },
+    "en": {
+      "name": "Hatsune Miku Symphony 2025"
+    }
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "id": "EVT-SYMPHONY-20251004",
+  "seriesId": "SER-014",
+  "seriesName": "初音ミクシンフォニー",
+  "name": "初音ミクシンフォニー 2025",
+  "startDate": "2025-10-04",
+  "endDate": "2025-10-04",
+  "year": 2025,
+  "performanceType": "単独公演",
+  "startTime": "18:00",
+  "city": "横浜",
+  "countryRegion": "日本",
+  "venueName": "横浜国際平和会議場",
+  "venueId": null,
+  "capacitySnapshot": null,
+  "setlistVariant": "単独公演",
+  "status": "開催済",
+  "granularity": "公演単位",
+  "roleType": "メイン",
+  "organizer": null,
+  "videoRelease": null,
+  "verificationStatus": "確認済み",
+  "sourceUrl": "https://w.atwiki.jp/hmiku/pages/80551.html",
+  "notes": "演奏：東京フィルハーモニー交響楽団。セットリスト（31曲）：https://w.atwiki.jp/hmiku/pages/80551.html。開演時刻：https://x.com/mikusymphony/status/1918154553129877747",
+  "recordUnit": "performance",
+  "setlistScope": "exact",
+  "i18n": {
+    "ja": {
+      "name": "初音ミクシンフォニー 2025"
+    },
+    "zh": {
+      "name": "初音未来交响乐 2025"
+    },
+    "en": {
+      "name": "Hatsune Miku Symphony 2025"
+    }
+  }
+}
