@@ -1,0 +1,38 @@
+{
+  "id": "EVT-SYMPHONY-20220702-D",
+  "seriesId": "SER-014",
+  "seriesName": "初音ミクシンフォニー",
+  "name": "初音ミクシンフォニー 2022",
+  "startDate": "2022-07-02",
+  "endDate": "2022-07-02",
+  "year": 2022,
+  "performanceType": "昼公演",
+  "startTime": "14:00",
+  "city": "東京",
+  "countryRegion": "日本",
+  "venueName": "サントリーホール",
+  "venueId": null,
+  "capacitySnapshot": null,
+  "setlistVariant": "昼公演",
+  "status": "開催済",
+  "granularity": "公演単位",
+  "roleType": "メイン",
+  "organizer": null,
+  "videoRelease": null,
+  "verificationStatus": "確認済み",
+  "sourceUrl": "https://w.atwiki.jp/hmiku/pages/80506.html",
+  "notes": "演奏：東京フィルハーモニー交響楽団。歌唱・映像演出なし。演出に関する公式告知：https://blog.piapro.net/2022/06/u220601_1.html。セットリスト（23曲）：https://w.atwiki.jp/hmiku/pages/80506.html",
+  "recordUnit": "performance",
+  "setlistScope": "exact",
+  "i18n": {
+    "ja": {
+      "name": "初音ミクシンフォニー 2022"
+    },
+    "zh": {
+      "name": "初音未来交响乐 2022"
+    },
+    "en": {
+      "name": "Hatsune Miku Symphony 2022"
+    }
+  }
+}
