@@ -1,0 +1,38 @@
+{
+  "id": "EVT-SYMPHONY-20230829",
+  "seriesId": "SER-014",
+  "seriesName": "初音ミクシンフォニー",
+  "name": "初音ミクシンフォニー 2023",
+  "startDate": "2023-08-29",
+  "endDate": "2023-08-29",
+  "year": 2023,
+  "performanceType": "単独公演",
+  "startTime": "19:00",
+  "city": "東京",
+  "countryRegion": "日本",
+  "venueName": "サントリーホール",
+  "venueId": null,
+  "capacitySnapshot": null,
+  "setlistVariant": "単独公演",
+  "status": "開催済",
+  "granularity": "公演単位",
+  "roleType": "メイン",
+  "organizer": null,
+  "videoRelease": null,
+  "verificationStatus": "確認済み",
+  "sourceUrl": "https://w.atwiki.jp/hmiku/pages/80537.html",
+  "notes": "演奏：東京フィルハーモニー交響楽団。指揮：栗田博文。セットリスト（22曲）：https://w.atwiki.jp/hmiku/pages/80537.html。開演時刻：https://x.com/mikusymphony/status/1695710051628208557",
+  "recordUnit": "performance",
+  "setlistScope": "exact",
+  "i18n": {
+    "ja": {
+      "name": "初音ミクシンフォニー 2023"
+    },
+    "zh": {
+      "name": "初音未来交响乐 2023"
+    },
+    "en": {
+      "name": "Hatsune Miku Symphony 2023"
+    }
+  }
+}
