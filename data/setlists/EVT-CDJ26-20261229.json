@@ -1,0 +1,96 @@
+{
+  "eventId": "EVT-CDJ26-20261229",
+  "tracks": [
+    {
+      "id": "EVT-CDJ26-20261229-S001",
+      "eventId": "EVT-CDJ26-20261229",
+      "songId": "SONG-0276",
+      "sequence": 1,
+      "sequenceStatus": "確認済み",
+      "performedTitle": "プシ",
+      "vocalsText": "初音ミク",
+      "producer": "r-906",
+      "performanceType": "miku_solo",
+      "sourceUrl": "https://adorehack.com/article/countdown-japan-26-27-setlist/",
+      "notes": null
+    },
+    {
+      "id": "EVT-CDJ26-20261229-S002",
+      "eventId": "EVT-CDJ26-20261229",
+      "songId": "SONG-0258",
+      "sequence": 2,
+      "sequenceStatus": "確認済み",
+      "performedTitle": "ハイパーリアリティショウ",
+      "vocalsText": "初音ミク",
+      "producer": "鬱P",
+      "performanceType": "miku_solo",
+      "sourceUrl": "https://adorehack.com/article/countdown-japan-26-27-setlist/",
+      "notes": null
+    },
+    {
+      "id": "EVT-CDJ26-20261229-S003",
+      "eventId": "EVT-CDJ26-20261229",
+      "songId": "SONG-0203",
+      "sequence": 3,
+      "sequenceStatus": "確認済み",
+      "performedTitle": "こちら、幸福安心委員会です。",
+      "vocalsText": "初音ミク",
+      "producer": "うたたP",
+      "performanceType": "miku_solo",
+      "sourceUrl": "https://adorehack.com/article/countdown-japan-26-27-setlist/",
+      "notes": null
+    },
+    {
+      "id": "EVT-CDJ26-20261229-S004",
+      "eventId": "EVT-CDJ26-20261229",
+      "songId": "SONG-0372",
+      "sequence": 4,
+      "sequenceStatus": "確認済み",
+      "performedTitle": "初音ミクの激唱",
+      "vocalsText": "初音ミク",
+      "producer": "Storyteller(GAiA×cosMo＠暴走P)",
+      "performanceType": "miku_solo",
+      "sourceUrl": "https://adorehack.com/article/countdown-japan-26-27-setlist/",
+      "notes": null
+    },
+    {
+      "id": "EVT-CDJ26-20261229-S005",
+      "eventId": "EVT-CDJ26-20261229",
+      "songId": "SONG-0164",
+      "sequence": 5,
+      "sequenceStatus": "確認済み",
+      "performedTitle": "アンノウン・マザーグース",
+      "vocalsText": "初音ミク",
+      "producer": "wowaka",
+      "performanceType": "miku_solo",
+      "sourceUrl": "https://adorehack.com/article/countdown-japan-26-27-setlist/",
+      "notes": null
+    },
+    {
+      "id": "EVT-CDJ26-20261229-S006",
+      "eventId": "EVT-CDJ26-20261229",
+      "songId": "SONG-0392",
+      "sequence": 6,
+      "sequenceStatus": "確認済み",
+      "performedTitle": "千本桜",
+      "vocalsText": "初音ミク",
+      "producer": "黒うさP",
+      "performanceType": "miku_solo",
+      "sourceUrl": "https://adorehack.com/article/countdown-japan-26-27-setlist/",
+      "notes": null
+    },
+    {
+      "id": "EVT-CDJ26-20261229-S007",
+      "eventId": "EVT-CDJ26-20261229",
+      "songId": "SONG-0133",
+      "sequence": 7,
+      "sequenceStatus": "確認済み",
+      "performedTitle": "Tell Your World",
+      "vocalsText": "初音ミク",
+      "producer": "livetune",
+      "performanceType": "miku_solo",
+      "sourceUrl": "https://adorehack.com/article/countdown-japan-26-27-setlist/",
+      "notes": null
+    }
+  ]
+}
