@@ -1,0 +1,38 @@
+{
+  "id": "EVT-CDJ26-20261229",
+  "seriesId": "SER-004",
+  "seriesName": "その他公式ライブ／出演",
+  "name": "COUNTDOWN JAPAN 26/27",
+  "startDate": "2026-12-29",
+  "endDate": "2026-12-29",
+  "year": 2026,
+  "performanceType": "フェス出演",
+  "startTime": "12:05",
+  "city": "千葉",
+  "countryRegion": "日本",
+  "venueName": "幕張メッセ",
+  "venueId": "VEN-0091",
+  "capacitySnapshot": null,
+  "setlistVariant": "単一公演",
+  "status": "開催済",
+  "granularity": "公演単位",
+  "roleType": "フェス出演",
+  "organizer": "ロッキング・オン・ジャパン",
+  "videoRelease": null,
+  "verificationStatus": "主催者SNSの検索インデックスと複数現地参加者の記録で本編7曲の曲順を照合",
+  "sourceUrl": "https://www.crypton.co.jp/cfm/news/2026/11/11cdj2627",
+  "notes": "2026年12月29日12:05（JST）、GALAXY STAGE。初音ミクが生演奏に合わせて歌唱・ダンス。公式サイト https://countdownjapan.jp/ が案内する主催者Instagram https://www.instagram.com/jfes_official/ のセットリスト検索インデックス（ミラー https://www.pixnoy.com/post/6717174269104917426342/ ）と複数参加者の当日報告 https://adorehack.com/article/countdown-japan-26-27-setlist/ で本編7曲を照合。Instagram原投稿は直接取得できていない。現地報告にあるリハーサル曲 Over Flow(er) は本編・集計に含めない。公式映像の収録有無は未確認。",
+  "recordUnit": "performance",
+  "setlistScope": "exact",
+  "i18n": {
+    "ja": {
+      "name": "COUNTDOWN JAPAN 26/27"
+    },
+    "zh": {
+      "name": "COUNTDOWN JAPAN 26/27"
+    },
+    "en": {
+      "name": "COUNTDOWN JAPAN 26/27"
+    }
+  }
+}
