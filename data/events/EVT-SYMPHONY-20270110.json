@@ -1,0 +1,38 @@
+{
+  "id": "EVT-SYMPHONY-20270110",
+  "seriesId": "SER-014",
+  "seriesName": "初音ミクシンフォニー",
+  "name": "初音ミクシンフォニー 2026-2027 Melodies on the Keys",
+  "startDate": "2027-01-10",
+  "endDate": "2027-01-10",
+  "year": 2027,
+  "performanceType": "単独公演",
+  "startTime": "18:00",
+  "city": "大阪",
+  "countryRegion": "日本",
+  "venueName": "大阪国際会議場メインホール（グランキューブ大阪）",
+  "venueId": null,
+  "capacitySnapshot": null,
+  "setlistVariant": "単独公演",
+  "status": "開催予定",
+  "granularity": "公演単位",
+  "roleType": "メイン",
+  "organizer": null,
+  "videoRelease": null,
+  "verificationStatus": "公式公演情報確認済み／セットリスト未公開",
+  "sourceUrl": "https://blog.piapro.net/2026/09/ob2609161.html",
+  "notes": "開場 17:00、開演 18:00（日本時間）。指揮：栗田博文。演奏：兵庫芸術文化センター管弦楽団。司会：初音ミク。ゲストピアニスト：まらしぃ。公演前のためセットリストは未登録。",
+  "recordUnit": "performance",
+  "setlistScope": "none",
+  "i18n": {
+    "ja": {
+      "name": "初音ミクシンフォニー 2026-2027 Melodies on the Keys"
+    },
+    "zh": {
+      "name": "初音未来交响乐 2026-2027 Melodies on the Keys"
+    },
+    "en": {
+      "name": "Hatsune Miku Symphony 2026-2027 Melodies on the Keys"
+    }
+  }
+}
