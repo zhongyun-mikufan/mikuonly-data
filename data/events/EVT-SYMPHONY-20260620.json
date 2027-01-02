@@ -1,0 +1,38 @@
+{
+  "id": "EVT-SYMPHONY-20260620",
+  "seriesId": "SER-014",
+  "seriesName": "初音ミクシンフォニー",
+  "name": "初音ミクシンフォニー 2026",
+  "startDate": "2026-06-20",
+  "endDate": "2026-06-20",
+  "year": 2026,
+  "performanceType": "単独公演",
+  "startTime": "14:00",
+  "city": "札幌",
+  "countryRegion": "日本",
+  "venueName": "札幌コンサートホール Kitara",
+  "venueId": null,
+  "capacitySnapshot": null,
+  "setlistVariant": "単独公演",
+  "status": "開催済",
+  "granularity": "公演単位",
+  "roleType": "メイン",
+  "organizer": null,
+  "videoRelease": null,
+  "verificationStatus": "確認済み",
+  "sourceUrl": "https://w.atwiki.jp/hmiku/pages/80458.html",
+  "notes": "演奏：札幌交響楽団。セットリスト（19曲）：https://w.atwiki.jp/hmiku/pages/80458.html。開場 13:00、開演 14:00（日本時間）：https://x.com/mikusymphony/status/2067911993743298941",
+  "recordUnit": "performance",
+  "setlistScope": "exact",
+  "i18n": {
+    "ja": {
+      "name": "初音ミクシンフォニー 2026"
+    },
+    "zh": {
+      "name": "初音未来交响乐 2026"
+    },
+    "en": {
+      "name": "Hatsune Miku Symphony 2026"
+    }
+  }
+}
