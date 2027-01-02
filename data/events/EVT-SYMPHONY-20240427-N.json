@@ -1,0 +1,38 @@
+{
+  "id": "EVT-SYMPHONY-20240427-N",
+  "seriesId": "SER-014",
+  "seriesName": "初音ミクシンフォニー",
+  "name": "初音ミクシンフォニー 2024",
+  "startDate": "2024-04-27",
+  "endDate": "2024-04-27",
+  "year": 2024,
+  "performanceType": "夜公演",
+  "startTime": "18:30",
+  "city": "東京",
+  "countryRegion": "日本",
+  "venueName": "サントリーホール",
+  "venueId": null,
+  "capacitySnapshot": null,
+  "setlistVariant": "夜公演",
+  "status": "開催済",
+  "granularity": "公演単位",
+  "roleType": "メイン",
+  "organizer": null,
+  "videoRelease": null,
+  "verificationStatus": "確認済み",
+  "sourceUrl": "https://w.atwiki.jp/hmiku/pages/80641.html",
+  "notes": "演奏：新日本フィルハーモニー交響楽団。セットリスト（19曲）：https://w.atwiki.jp/hmiku/pages/80641.html",
+  "recordUnit": "performance",
+  "setlistScope": "exact",
+  "i18n": {
+    "ja": {
+      "name": "初音ミクシンフォニー 2024"
+    },
+    "zh": {
+      "name": "初音未来交响乐 2024"
+    },
+    "en": {
+      "name": "Hatsune Miku Symphony 2024"
+    }
+  }
+}
